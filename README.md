@@ -1,2 +1,2 @@
 # torush
-A terminal emulator in amd64 assembly
+A terminal emulator for wayland in amd64 assembly
